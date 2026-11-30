@@ -252,7 +252,6 @@ kernel-cachyos-core
 kernel-cachyos-devel
 kernel-cachyos-devel-matched
 kernel-cachyos-modules
-kernel-modules-core
 kexec-tools
 keyd
 kf6-baloo-file

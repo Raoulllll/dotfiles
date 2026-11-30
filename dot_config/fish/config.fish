@@ -13,6 +13,8 @@ fish_add_path -m ~/.local/bin
 
 # Initialize smart tools
 if command -v zoxide > /dev/null
+    # fish 4.9 embeds cd.fish, zoxide 0.9.8 expects it as a file: define its copy of cd first
+    functions -q __zoxide_cd_internal; or functions -c cd __zoxide_cd_internal
     zoxide init fish | source
 end
 
