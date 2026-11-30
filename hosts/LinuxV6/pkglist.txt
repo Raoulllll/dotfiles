@@ -170,6 +170,7 @@ glslang
 gnome-calculator
 gnome-connections
 gnome-keyring
+gnome-keyring-pam
 gnome-maps
 gnome-mines
 gnome-software
