@@ -1,4 +1,6 @@
-{{- $server := has .chezmoi.hostname (list "ubuntu" "pie" "immich-pi") -}}
+{{- /* WSL has no desktop: the DE module waits ~20 s there, so WSL gets the server boxes (2026-11-30) */ -}}
+{{- $wsl := and (eq .chezmoi.os "linux") (contains "microsoft" (lower .chezmoi.kernel.osrelease)) -}}
+{{- $server := or (has .chezmoi.hostname (list "ubuntu" "pie" "immich-pi")) $wsl -}}
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
   "logo": {
