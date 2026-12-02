@@ -126,3 +126,7 @@ test -d $HOME/.docker/bin; and fish_add_path -a $HOME/.docker/bin
 # Added by LM Studio CLI (lms)
 set -gx PATH $PATH /Users/roehl/.lmstudio/bin
 # End of LM Studio CLI section
+
+# bun
+set --export BUN_INSTALL "$HOME/.bun"
+set --export PATH $BUN_INSTALL/bin $PATH
