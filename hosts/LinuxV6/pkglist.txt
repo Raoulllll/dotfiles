@@ -18,7 +18,6 @@ android-udev-rules
 ark
 arp-scan
 artcraft-launcher
-asunder
 at
 atheros-firmware
 at-spi2-atk
@@ -39,7 +38,6 @@ bc
 bcc
 bcc-tools
 bind-utils
-blackbox-terminal
 bluedevil
 bluez-cups
 brasero
@@ -168,7 +166,6 @@ glibc
 glibc-all-langpacks
 glslang
 gnome-calculator
-gnome-connections
 gnome-keyring
 gnome-keyring-pam
 gnome-maps
@@ -229,7 +226,6 @@ k3b
 kaccounts-integration-qt6
 kaccounts-providers
 kactivitymanagerd
-kate
 kbd
 kbd-legacy
 kcharselect
@@ -265,13 +261,11 @@ kio-admin
 kio-gdrive
 kitty
 kjournald
-kmail
 kmenuedit
 kmscon
 koko
 konsole
 krdp
-krfb
 krita
 kscreen
 kscreenlocker
@@ -280,7 +274,6 @@ kunifiedpush
 kwalletmanager5
 kwayland-integration
 kwin
-kwrite
 lact
 layer-shell-qt
 less
@@ -492,7 +485,6 @@ python3-wcwidth
 python3-websockets
 python3-yarl
 python3-zipp
-qbittorrent
 qcom-wwan-firmware
 qemu-guest-agent
 qt6-qtbase-private-devel
@@ -507,8 +499,6 @@ radeontop
 realmd
 realtek-firmware
 redhat-systemd-presets-desktop
-remmina
-remmina-plugins-vnc
 rocm
 rootfiles
 rpm
@@ -567,7 +557,6 @@ terra-release
 terra-release-extras
 terra-release-mesa
 thermald
-tigervnc
 time
 tiwilink-firmware
 toolbox

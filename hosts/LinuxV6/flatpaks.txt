@@ -1,5 +1,4 @@
 ai.lmstudio.lm-studio
-ca.littlesvr.asunder
 com.bambulab.BambuStudio
 com.github.IsmaelMartinez.teams_for_linux
 com.github.jeromerobert.pdfarranger
@@ -11,13 +10,10 @@ com.heroicgameslauncher.hgl
 com.microsoft.Edge
 com.modrinth.ModrinthApp
 com.moonlight_stream.Moonlight
-com.pikatorrent.PikaTorrent
 com.rcloneui.RcloneUI
-com.rustdesk.RustDesk
 com.spotify.Client
 com.stremio.Stremio
 com.super_productivity.SuperProductivity
-com.transmissionbt.Transmission
 com.unity.UnityHub
 com.usebottles.bottles
 com.vysp3r.ProtonPlus
