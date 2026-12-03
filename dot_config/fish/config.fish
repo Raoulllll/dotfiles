@@ -107,8 +107,13 @@ end
 # Schlüssel beim ersten Start automatisch laden
 if status is-interactive
     if not ssh-add -l > /dev/null 2>&1
-        # asks once per login for the passphrases (id_ed25519: servers + Forgejo, id_chezmoi: GitHub)
-        ssh-add ~/.ssh/id_ed25519 ~/.ssh/id_chezmoi
+        # main-pc: passphrases come silently from KWallet (same script as the login autostart, which kitty can beat)
+        if test -x ~/.local/bin/ssh-add-login
+            ~/.local/bin/ssh-add-login
+        else
+            # asks once per login for the passphrases (id_ed25519: servers + Forgejo, id_chezmoi: GitHub)
+            ssh-add ~/.ssh/id_ed25519 ~/.ssh/id_chezmoi
+        end
     end
 end
 set -gx EDITOR micro
