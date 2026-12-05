@@ -203,6 +203,7 @@ hyperv-daemons
 ibus-mozc
 icoextract-thumbnailer
 inkscape
+innoextract
 intel-audio-firmware
 intel-gpu-firmware
 intel-lpmd
@@ -594,6 +595,7 @@ words
 wpa_supplicant
 x264
 x265
+xdelta
 xfsprogs
 xwaylandvideobridge
 yazi

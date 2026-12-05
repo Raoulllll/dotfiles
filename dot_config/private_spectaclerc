@@ -4,7 +4,7 @@ annotationToolType=7
 [ImageSave]
 imageSaveLocation=file:///home/roehl/Pictures/Screenshots/
 lastImageSaveAsLocation=file:///home/roehl/Pictures/1 GPU Cyberpunk.png
-lastImageSaveLocation=file:///home/roehl/Pictures/Screenshots/Screenshot_20261022_183654.png
+lastImageSaveLocation=file:///home/roehl/Pictures/Screenshots/Screenshot_20261205_152506.png
 translatedScreenshotsFolder=Screenshots
 
 [VideoSave]
@@ -13,3 +13,4 @@ translatedScreencastsFolder=Screencasts
 [ViewerWindow]
 2 screens: Height=570
 2 screens: Width=902
+3 screens: Window-Maximized=true
