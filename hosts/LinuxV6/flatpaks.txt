@@ -28,6 +28,7 @@ io.github.dvlv.boxbuddyrs
 io.github.Foldex.AdwSteamGtk
 io.github.htkhiem.Euphonica
 io.github.kolunmi.Bazaar
+io.github.philipk.boilr
 io.github.realgarit.PKHeX-Avalonia
 io.gitlab.adhami3310.Impression
 io.gitlab.theevilskeleton.Upscaler
