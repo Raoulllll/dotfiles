@@ -567,6 +567,7 @@ tree
 udev-joystick-blacklist-rm
 udisks2
 udisks2-btrfs
+umu-launcher
 unrar
 unzip
 usb_modeswitch

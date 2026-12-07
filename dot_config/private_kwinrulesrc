@@ -1,2 +1,12 @@
 [General]
+Order=df1ff8d2-717b-4072-8eb1-1c498c1d46e0
 rules=
+
+[df1ff8d2-717b-4072-8eb1-1c498c1d46e0]
+Description=Application settings for steam_app_default
+clientmachine=localhost
+fullscreen=true
+fullscreenrule=3
+title=Americas | larp 60 fps 16.7 ms/frame 13 draws/frame
+wmclass=steam_app_default
+wmclassmatch=1
