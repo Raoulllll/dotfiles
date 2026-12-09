@@ -1,7 +1,7 @@
 [misc]
 display_time = true
 assume_yes = true
-no_retry = true
+ask_retry = false   # was no_retry (removed in topgrade 18)
 disable = [
   "firmware", "nix", "containers", "spicetify", "chezmoi",
   "waydroid",     # parser bug in topgrade 17.15.0, fails every run
