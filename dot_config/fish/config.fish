@@ -105,7 +105,8 @@ if not test -S "$SSH_AUTH_SOCK"
 end
 
 # Schlüssel beim ersten Start automatisch laden
-if status is-interactive
+# not over SSH: KWallet/ksshaskpass need the desktop (else Qt "could not connect to display" errors)
+if status is-interactive; and not set -q SSH_CONNECTION
     if not ssh-add -l > /dev/null 2>&1
         # main-pc: passphrases come silently from KWallet (same script as the login autostart, which kitty can beat)
         if test -x ~/.local/bin/ssh-add-login
