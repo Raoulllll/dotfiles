@@ -11,6 +11,7 @@ com.microsoft.Edge
 com.modrinth.ModrinthApp
 com.moonlight_stream.Moonlight
 com.rcloneui.RcloneUI
+com.rustdesk.RustDesk
 com.spotify.Client
 com.stremio.Stremio
 com.super_productivity.SuperProductivity
