@@ -101,6 +101,7 @@ deno
 diffstat
 distrobox
 dnf5
+dnf5-plugin-automatic
 dnf5-plugins
 dnsmasq
 docker-buildx-plugin
