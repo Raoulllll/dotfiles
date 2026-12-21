@@ -136,3 +136,6 @@ set -gx PATH $PATH /Users/roehl/.lmstudio/bin
 # bun
 set --export BUN_INSTALL "$HOME/.bun"
 set --export PATH $BUN_INSTALL/bin $PATH
+
+# Added by Radicle.
+export PATH="$PATH:/home/roehl/.radicle/bin"

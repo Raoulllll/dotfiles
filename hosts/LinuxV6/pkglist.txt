@@ -309,6 +309,7 @@ libX11-devel
 libxcrypt-compat
 libXcursor-devel
 libXi-devel
+libxshmfence-devel
 libXtst-devel
 linux-firmware
 livesys-scripts
@@ -512,6 +513,7 @@ rpmfusion-nonfree-release
 r-quick-share
 rsync
 rsyslog
+rustup
 samba-client
 samba-usershares
 sassc
