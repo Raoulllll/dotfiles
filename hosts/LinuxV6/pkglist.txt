@@ -123,6 +123,7 @@ ethtool
 exfatprogs
 extra-cmake-modules
 eza
+f3
 fastfetch
 fcitx5-configtool
 fcitx5-gtk
