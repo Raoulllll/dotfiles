@@ -339,6 +339,7 @@ mesa-vulkan-drivers
 meson
 micro
 microcode_ctl
+mingw64-gcc
 mobile-broadband-provider-info
 mozc
 mpage
