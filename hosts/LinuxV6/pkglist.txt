@@ -128,7 +128,6 @@ fastfetch
 fcitx5-configtool
 fcitx5-gtk
 fcitx5-mozc
-fcitx5-qt
 fcitx5-qt-qt5gui
 fcitx5-qt-qt6gui
 fedora-flathub-remote
