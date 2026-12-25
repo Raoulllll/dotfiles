@@ -2,6 +2,9 @@
 NumLock=0
 RepeatDelay=900
 
+[Libinput][10462][4868][Valve Software Steam Controller Puck]
+PointerAcceleration=1.000
+
 [Libinput][1356][3302][DualSense Wireless Controller Touchpad]
 Enabled=false
 
